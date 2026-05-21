@@ -1,0 +1,8 @@
+id,answer
+q1,paris is the capital of france
+q2,red green
+q3,George Orwell wrote Nineteen Eighty-Four
+q4,Water boils at one hundred degrees celsius!
+q6,keep punctuation please
+q7,this id is not in the gold file and should only count as an extra prediction
+q8,"A longer row is kept here so the fixture resembles a real export with notes commas and harmless extra wording in the answer field"
